@@ -1,0 +1,1 @@
+remove desktop file under /etc/xdg/autostart
